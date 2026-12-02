@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>Login</title>
+</head>
+<body class="login">
+    <div class="content">
+        <header>
+            <h1>ToDo App</h1>
+        </header>
+
+        <h3 class="welcome">Welcome to LEEF ToDo List App</h3>
+        <p>Please log in and manage your tasks</p>
+
+        <form method="POST" action="/login" id="login-form">
+            <div>
+                <label for="email">Email</label> <br>
+                <input type="email" name="email" id="email" class="extend">
+            </div>
+
+            <div class="pw-wrap">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password">
+                <button type="button" id="tog-btn">Show</button>
+            </div>
+
+            <div>
+                <button type="submit" class="extend">Log in</button>
+            </div>
+
+            <p>Don't have an account? <a href="{{ url_for('reg') }}">Get started</a></p>
+        </form>
+    </div>
+
+    <footer>&copy2026 LEEF Center. All rights reserved.</footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

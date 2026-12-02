@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>Register</title>
+</head>
+<body class="register">
+    <div class="content">
+        <header>
+            <h1>ToDo App</h1>
+        </header>
+
+        <h3 class="welcome">Welcome to LEEF ToDo List App</h3>
+        <p>Create a free account</p>
+
+        <form method="POST" action="/register" id="user-form">
+            <div>
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" class="extend">
+            </div>
+
+            <div>
+                <label for="email">Email</label> <br>
+                <input type="email" name="email" id="email" class="extend">
+            </div>
+
+            <div class="pw-wrap">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password">
+                <button type="button" id="tog-btn">Show</button>
+            </div>
+
+            <div>
+                <button type="submit" class="extend">Submit</button>
+            </div>
+
+            <p>Have an account? <a href="{{ url_for('log_in') }}">Log in</a></p>
+        </form>
+    </div>
+
+    <footer>&copy2026 LEEF Center. All rights reserved.</footer>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

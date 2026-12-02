@@ -1,0 +1,741 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: #0b1220;
+    color: #fff;
+}
+
+.content {
+    flex: 1;
+}
+
+header {
+    background: #212635;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    border-bottom: 2px solid #3c83f640;
+}
+
+h1 {
+    color: #0ea5e9;
+    text-shadow: 2px 2px 2px #fc801b;
+}
+
+.welcome {
+    margin-top: 120px;
+    margin-bottom: 30px;
+    text-align: center;
+    word-spacing: 5px;
+    font-family: cursive;
+    font-size: 1.5rem;
+}
+
+.welcome span {
+    color: #ff91ac;
+}
+
+.content p {
+    text-align: center;
+}
+
+.login form,
+.register form {
+    width: 20%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    background: #060b14;
+    border: 1px solid #312f2f;
+}
+
+.login form div,
+.register form div {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.login form {
+    padding: 50px 0 50px 0;
+}
+
+.register form {
+    padding: 30px 0 30px 0;
+}
+
+.login form div:nth-child(1),
+.login form div:nth-child(2),
+.register form div:nth-child(1),
+.register form div:nth-child(2),
+.register form div:nth-child(3) {
+    margin-bottom: 15px
+}
+
+.login form div input,
+.register form div input {
+    border-radius: 5px;
+    background: #060b14;
+    border: 1px solid #585454;
+    color: #fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.login form div input:focus,
+.register form div input:focus {
+    outline: none;
+    border: 1px solid #0ea5e9;
+}
+
+.login form div:nth-child(3) button,
+.register form div:nth-child(4) button {
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 15px;
+    border: none;
+    color: #000;
+    background: #0ea5e9;
+    font-weight: bold;
+    font-size: 0.9rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.login form div:nth-child(3) button:hover,
+.register form div:nth-child(4) button:hover {
+    background: #0588c5;
+    transition: 0.5s;
+}
+
+.login form div input,
+.login form div:nth-child(3) button,
+.register form div input,
+.register form div:nth-child(4) button {
+    height: 30px;
+}
+
+.extend {
+    width: 100%;
+}
+
+.pw-wrap {
+    display: flex;
+    flex-direction: column;
+    position: relative; 
+}
+
+.pw-wrap button {
+    position: absolute;
+    right: 5px;
+    bottom: 7px;
+    border: none;
+    background: #060b14;
+    color: #808081;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+a:hover {
+    color: #0ea5e9;
+    transition: 0.5s;
+}
+
+.dashboard .link {
+    position: fixed;
+    right: 50px;
+    z-index: 1000;
+    display: flex;
+}
+
+.dashboard .link button {
+    text-decoration: none;
+    border:  1px solid #fff;
+    color: black;
+    padding: 5px 5px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.dashboard .link button:hover {
+    background: #f01a3a;;
+    border-color: #f01a3a;
+    transition: 0.5s;
+    color: #fff;
+    cursor: pointer;
+}
+
+.dashboard form {
+    width: 15%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background: #060b14;
+    border-radius: 5px;
+    border: 1px solid #312f2f;
+}
+
+.task-wrap {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.task-wrap button {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    border: none;
+    background: #0b1220;
+    color: #fff;
+    font-weight: bold;
+    font-size: large;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.task-wrap button:hover {
+    color: #0ea5e9;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.dashboard form div {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.dashboard form div input,
+.dashboard form div button {
+    width: 100%;
+    height: 30px;
+}
+
+.dashboard form div input {
+    border-radius: 5px;
+    background: #060b14;
+    border: 1px solid #585454;
+    color: #fff;
+}
+
+.dashboard form div input:focus {
+    outline: none;
+    border: 1px solid #0ea5e9;
+}
+
+.dashboard form div button {
+    margin-bottom: 20px;
+    border: none;
+    color: #000;
+    background: #26bf5e;
+    font-weight: 500;
+}
+
+.dashboard form div button:hover {
+    background: #09a040;
+    transition: 0.5s;
+}
+
+.dashboard form div:first-child {
+    margin-bottom: 30px;
+}
+
+.delete {
+    width: 15%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 60px;
+}
+
+.delete button {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    height: 30px;
+    border: none;
+    color: #000;
+    color: #eadcdc;
+    background: #f01a3a;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.delete button:hover {
+    background: #ff0324;
+    transition: 0.5s;
+}
+
+.dashboard form div button,
+.delete button {
+    border-radius: 15px;
+    border-width: 1px;
+    cursor: pointer;
+}
+
+.tab {
+    margin: 30px auto 0 auto;
+    width: 80%;
+}
+
+table {
+    width: 100%;
+}
+
+table thead tr th {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+table tbody tr td:nth-child(4) div {
+    width: 30%;
+    display: inline-block;
+    align-items: center;
+}
+
+table tbody tr td:nth-child(4) div button {
+    padding: 5px;
+    border-radius: 15px;
+    width: 65px;
+    border-width: 1px;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+
+table tbody tr td:nth-child(4) div:first-child button {
+    border: none;
+    color: #000;
+    background: #26bf5e;
+    font-weight: 500;
+}
+
+table tbody tr td:nth-child(4) div:first-child button:hover {
+    background: #09a040;
+    transition: 0.5s;
+}
+
+table tbody tr td:nth-child(4) div:nth-child(2) button {
+    border: none;
+    color: #000;
+    background: #fc801b;
+    font-weight: 500;
+}
+
+table tbody tr td:nth-child(4) div:nth-child(2) button:hover {
+    background: #e96d07;
+    transition: 0.5s;
+}
+
+table tbody tr td:nth-child(4) div:nth-child(3) button {
+    border: none;
+    color: #000;
+    background: #f01a3a;
+    font-weight: 500;
+}
+
+table tbody tr td:nth-child(4) div:nth-child(3) button:hover {
+    background: #ff0324;
+    transition: 0.5s;
+}
+
+table tbody tr td {
+    text-align: center;
+    padding: 15px 1px 15px 1px;
+}
+
+footer {
+    background: #060b14;
+    color: #dbdbdd;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    text-align: center;
+    border-top: 1px solid #808081;
+    margin-top: 60px;
+}
+
+
+
+/*-------------------------------------- MEDIA QUERY---------------------------------*/
+
+@media screen and (max-width: 1470px) {
+    .login form,
+    .register form {
+        width: 25%;
+    }
+}
+
+@media screen and (max-width: 1150px) {
+    .login form,
+    .register form {
+        width: 30%;
+    }
+
+    .tab {
+        width: 90%;
+    }
+
+    .dashboard form {
+        width: 20%;
+    }
+
+    .dashboard form div {
+        width: 70%;
+    }
+
+    .delete {
+        width: 20%;
+    }
+
+    .delete button {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .welcome {
+        font-size: 1.3rem;
+    }
+
+    .login form div label,
+    .register form div label,
+    .dashboard form div label,
+    .login p,
+    .register p, 
+    footer {
+        font-size: 0.9rem;
+    }
+
+    .dashboard form {
+        width: 25%;
+    }
+
+    .delete {
+        width: 25%;
+    }
+
+    .tab {
+        width: 95%;
+    }
+
+    table tbody tr td {
+        padding-top: 10px;
+        padding-bottom: 10px;
+        font-size: 0.9rem;
+    }
+
+    table tbody tr td:nth-child(4) div button {
+        padding: 3px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .login form,
+    .register form {
+        width: 35%;
+    }
+
+    .login form div:nth-child(3) button,
+    .register form div:nth-child(4) button {
+        font-size: 0.8rem;
+    }
+
+    .task-wrap button {
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .welcome {
+        font-size: 1.2rem;
+    }
+
+    .login form {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .register form {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .login form div label,
+    .register form div label,
+    .dashboard form div label,
+    .login p,
+    .register p {
+        font-size: 0.8rem;
+    }
+
+    .dashboard .link {
+        right: 20px
+    }
+
+    .dashboard .link button {
+        padding: 3px;
+        font-size: 0.8rem;
+    }
+
+    .dashboard form {
+        width: 30%;
+    }
+
+    .delete {
+        width: 30%;
+    }
+
+    .tab {
+        width: 100%;
+    }
+
+    table thead tr th {
+        font-size: 0.9rem;
+    }
+
+    table tbody tr td {
+        font-size: 0.8rem;
+    }
+
+    table tbody tr td:nth-child(4) div button {
+        font-size: 0.7rem;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .login form,
+    .register form {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width: 570px) {
+
+    .login form,
+    .register form {
+        width: 45%;
+    }
+
+    .dashboard .link button {
+        padding: 2px;
+        font-size: 0.6rem;
+    }
+
+    .dashboard form {
+        width: 35%;
+    }
+
+    .delete {
+        width: 35%;
+    }
+
+    .dashboard form div {
+        width: 60%;
+    }
+
+    table tbody tr td:nth-child(4) div button {
+        padding: 1;
+        width: 55px;
+    }
+
+    table thead tr th {
+        font-size: 0.8rem;
+    }
+
+    .delete button {
+        width: 60%;
+    }
+
+    footer {
+        font-size: 0.8rem;
+    }
+}
+
+@media screen and (max-width: 490px) {
+    header {
+        flex-direction: column;
+    }
+
+    h1 {
+        margin-top: 5px;
+        margin-bottom: 5px;
+        font-size: 1.3rem;
+    }
+
+    .welcome {
+        font-size: 1rem;
+    }
+
+    .login form,
+    .register form {
+        width: 50%;
+    }
+
+    .login p,
+    .register p {
+        font-size: 0.7rem;
+    }
+
+    .login form div:nth-child(3) button,
+    .register form div:nth-child(4) button {
+        font-size: 0.7rem;
+    }
+
+    .login form div input,
+    .login form div:nth-child(3) button,
+    .register form div input,
+    .register form div:nth-child(4) button {
+        height: 25px;
+    }
+
+    .pw-wrap button {
+        bottom: 5px;
+        font-size: 0.7rem;
+    }
+
+    .dashboard .link {
+        position: relative;
+        right: 0;
+    }
+
+    .dashboard form {
+        width: 40%;
+    }
+
+    .delete {
+        width: 40%;
+    }
+
+    .delete button,
+    .dashboard form div button {
+        font-size: 0.7rem;
+    }
+
+    .tab {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        border-collapse: collapse;
+        min-width: 600px;
+    }
+}
+
+@media screen and (max-width: 385px) {
+    header {
+        height: 60px;
+    }
+
+    h1 {
+        margin-top: 0;
+        font-size: 1.2rem;
+    }
+
+   .welcome {
+        font-size: 0.9rem;
+        margin-top: 100px;
+    }
+
+    .login form,
+    .register form {
+        width: 60%;
+    }
+
+    .login form {
+        padding-bottom: 10px;
+    }
+
+    .register form {
+        padding-bottom: 0;
+    }
+
+    .login form div label,
+    .register form div label,
+    .dashboard form div label {
+        font-size: 0.7rem;
+    }
+
+    .login form div:nth-child(3) button,
+    .register form div:nth-child(4) button {
+        font-weight: 500;
+    }
+
+    .dashboard form {
+        width: 45%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .delete {
+        width: 45%;
+    }
+
+    table thead tr th {
+        font-size: 0.7rem;
+    }
+
+    footer {
+        font-size: 0.7rem;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .login form,
+    .register form {
+        width: 65%;
+    }
+
+    .login form div:nth-child(3) button,
+    .register form div:nth-child(4) button {
+        margin-top: 0;
+    }
+
+    .dashboard form {
+        width: 48%;
+    }
+
+    .delete {
+        width: 48%;
+    }
+
+    .delete button,
+    .dashboard form div button {
+        font-size: 0.6rem;
+    }
+}
+
+@media screen and (max-width: 300px) {
+    .login form {
+        width: 75%;
+    }
+}

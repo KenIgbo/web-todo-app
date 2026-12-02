@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>Dashboard</title>
+</head>
+<body class="dashboard">
+    <div class="content">
+        <header>
+            <h1>ToDo App</h1>
+            <div class="link">
+                <button type="button" id="log-out">Log out</button>
+            </div>
+        </header>
+
+        <h3 class="welcome">Hi <span id="user-name">Guest</span>! Welcome to your Dashboard</h3>
+
+        <div class="task-wrap">
+            <button type="button" id="show">add task</button>
+        </div>
+
+        <form action="/dashboard" id="task-form" style="display: none;">
+            <div>
+                <label for="task">Title</label>
+                <input type="text" name="title" id="title">
+            </div>
+
+            <div>
+                <button type="submit">Add</button>
+            </div>
+        </form>
+
+        <div class="delete">
+            <button type="button" id="delete-all">Delete tasks</button>
+        </div>
+
+        <div class="tab">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Position</th>
+                        <th>Title</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tasks-list">
+                    <!-- JS will put users here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>&copy2026 LEEF Center. All rights reserved.</footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
