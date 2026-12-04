@@ -183,8 +183,6 @@ if (taskForm) {
     taskForm.addEventListener("submit", async function (event) {
         event.preventDefault();
 
-        // let user_id;
-
         const title = document.getElementById("title").value.trim();
 
         if (!title) {
@@ -241,10 +239,11 @@ async function deleteTasks() {
     if (deleteAll) {
         const confirmed = confirm("All tasks will be deleted... this action cannot be undone!");
 
-        if (!confirmed) return;
+        if (!confirmed) {
+            return;
+        }
 
         try {
-
             const response = await fetch('/tasks', {
                 method: "DELETE"
             });
